@@ -1,0 +1,18 @@
+turtlebot3: #namespace
+    linear_forward_speed: 0.35 # Speed for going forwards
+    linear_turn_speed: 0.05 # Linear speed when turning
+    angular_speed: 1.0 # Angular speed when turning Left or Right
+
+    scan_ranges: 360 #  Number of scans to use, e.g 37 means 36 scans because the last scan is the same as the first scan
+    max_scan_range: 1.0 #1.0 #2.0 #12.0
+    min_scan_range: 0.2 #0.15 #0.17 #0.22 #0.17 #0.22 #0.22 #0.3 #0.15 # Change to 0.0 for testing (to get reliable social and ego score readings)
+
+    desired_pose:
+      x: -5.0 #5.0 #13.0 #2.0 # Change to -2.0 for testing environment
+      y: 0.0 #18.0 #0.0 # Change to 2.0 for testing environment
+      z: 0.0
+
+    starting_pose:
+      x: 5.0 #9.0 #0.0 #0.75 # Change to 1.0 for testing environment
+      y: 0.0 #15.0 #0.0 #-0.75 # Change to 0.0 for testing environment
+      z: 0.0

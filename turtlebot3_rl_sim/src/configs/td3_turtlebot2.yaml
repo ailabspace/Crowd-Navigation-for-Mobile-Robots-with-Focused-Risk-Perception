@@ -1,0 +1,8 @@
+turtlebot3:
+    actor_alpha: 0.0003
+    critic_alpha: 0.0003
+    gamma: 0.99
+    tau: 0.005 #0.005 #0.01
+    nepisodes: 3030
+    nsteps: 1000
+    stage_name: "_original_rsspaper2026/turtlebot2_second_movingobstacle_groundtruth_k8_attention"

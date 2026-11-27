@@ -1,0 +1,32 @@
+<launch>
+  <!-- Nodelet manager -->
+  <node pkg="nodelet" type="nodelet" name="depth_proc_manager" args="manager" output="screen" />
+
+  <!-- Depth registration nodelet -->
+  <!--<node pkg="nodelet" type="nodelet" name="depth_register"
+        args="load depth_image_proc/register depth_proc_manager" output="screen">
+    <param name="approximate_sync" value="true"/>
+
+    <remap from="depth/image_rect"     to="/camera/depth/image_raw"/>
+    <remap from="depth/camera_info"    to="/camera/depth/camera_info"/>
+    <remap from="rgb/image_rect"       to="/camera/rgb/image_raw"/>
+    <remap from="rgb/camera_info"      to="/camera/rgb/camera_info"/>
+  </node>-->
+
+  <!-- RGB image rectification -->
+  <!--<node name="rgb_image_proc" pkg="image_proc" type="image_proc" output="screen">
+    <remap from="image_raw" to="/camera/rgb/image_raw"/>
+    <remap from="camera_info" to="/camera/rgb/camera_info"/>
+  </node>-->
+
+
+  <!-- Point cloud generation nodelet -->
+  <node pkg="nodelet" type="nodelet" name="point_cloud_xyzrgb"
+        args="load depth_image_proc/point_cloud_xyzrgb depth_proc_manager" output="screen">
+    <param name="approximate_sync" value="true"/>
+
+    <remap from="rgb/camera_info"     to="/camera/rgb/camera_info"/>
+    <remap from="rgb/image_rect_color"  to="/camera/rgb/image_rect_color"/>
+    <remap from="depth_registered/image_rect"    to="/camera/depth_registered/image_raw"/>
+  </node>
+</launch>

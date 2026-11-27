@@ -1,0 +1,8 @@
+turtlebot3:
+    actor_alpha: 0.0003
+    critic_alpha: 0.0003
+    gamma: 0.99
+    tau: 0.005 #0.005 #0.01
+    nepisodes: 5100
+    nsteps: 500 #1000
+    stage_name: "b_obst_crowdnav_learning_cppenalty"
