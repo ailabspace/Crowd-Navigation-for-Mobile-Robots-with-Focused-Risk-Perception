@@ -12,7 +12,8 @@ If you have found this repository useful or have used this repository in any of 
 
 * [Installation](#installation)
 * [Repository contents](#repository-contents)
-* [Getting started](#getting-started)
+* [Getting started (Simulation)](#getting-started-in-simulation)
+* [Getting started (Real-world)](#getting-started-in-the-real-world)
 * [Hardware and software information](#hardware-and-software-information)
 * [BibTeX Citation](#bibtex-citation)
 * [Acknowledgments](#acknowledgments)
@@ -29,7 +30,7 @@ If you have found this repository useful or have used this repository in any of 
 
 **turtlebot3_simulations** - This folder contains the Gazebo simulation launch files, models, and worlds.
 
-## Getting Started
+## Getting Started in Simulation
 
 **Start ROSCORE**
 
@@ -121,7 +122,7 @@ random_goal=True in def reset()
 
 6. Run `roslaunch turtlebot3_rl_sim start_td3_training_turtlebot2_attention.launch` in your terminal.
 
-**Real-world testing (deployment)** 
+## Getting Started in the Real World
 
 1. Physical deployment requires the TurtleBot2 itself and a remote PC to run.
 
