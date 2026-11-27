@@ -12,6 +12,7 @@ If you have found this repository useful or have used this repository in any of 
 
 * [Installation](#installation)
 * [Repository contents](#repository-contents)
+* [Pretrained models](#pretrained-models)
 * [Getting started (Simulation)](#getting-started-in-simulation)
 * [Getting started (Real-world)](#getting-started-in-the-real-world)
 * [Hardware and software information](#hardware-and-software-information)
@@ -29,6 +30,15 @@ If you have found this repository useful or have used this repository in any of 
 **turtlebot3_rl_sim** - This folder contains files for the robot to run our version of TD3 (with focused risk perception).
 
 **turtlebot3_simulations** - This folder contains the Gazebo simulation launch files, models, and worlds.
+
+## Pretrained models
+Download from the [Releases page](https://github.com/ailabspace/Crowd-Navigation-for-Mobile-Robots-with-Focused-Risk-Perception/releases), or:
+
+```bash
+cd turtlebot3_rl_sim/src/models/td3/
+wget https://github.com/ailabspace/Crowd-Navigation-for-Mobile-Robots-with-Focused-Risk-Perception/releases/download/v1.0/turtlebot2_second_movingobstacle_groundtruth_.tar.xz
+tar -xJf turtlebot2_second_movingobstacle_groundtruth_.tar.xz
+```
 
 ## Getting Started in Simulation
 
