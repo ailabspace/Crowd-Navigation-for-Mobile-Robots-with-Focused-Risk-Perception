@@ -1,0 +1,29 @@
+<launch>
+    <arg name="model" default="burger" doc="model type [burger, waffle]"/>
+    <arg name="x" default="1.0" /> <!-- -2.0 for default t3 map, -1.0 for stage 1 to 3 map, -0.7 for stage 4, custom stage map: -0.7-->
+    <arg name="y" default="-1.0" />
+    <arg name="z" default="0.3" />
+    <arg name="roll" default="0.0"/>
+    <arg name="pitch" default="0.0"/>
+    <arg name="yaw" default="3.14"/>
+
+
+  <!-- Turtlebot -->
+  <arg name="base"         value="$(optenv ROBOT_BASE kobuki)"/> <!-- create, roomba -->
+  <arg name="battery"      value="$(optenv ROBOT_BATTERY /proc/acpi/battery/BAT0)"/>  <!-- /proc/acpi/battery/BAT0 -->
+  <!--arg name="gui"          default="true"/-->
+  <arg name="stacks"       value="$(optenv ROBOT_STACKS hexagons)"/>  <!-- circles, hexagons -->
+  <arg name="laser_sensor" value="$(optenv ROBOT_LASER_SENSOR hokuyo_kinect)"/>  <!-- laser, hokuyo lidar -->
+  <arg name="3d_sensor"    value="$(optenv TURTLEBOT_3D_SENSOR kinect)"/>  <!-- kinect, asus_xtion_pro -->
+
+  <include file="$(find robot_gazebo)/launch/includes/$(arg base).launch.xml">
+      <arg name="base" value="$(arg base)"/>
+      <arg name="stacks" value="$(arg stacks)"/>
+      <arg name="3d_sensor" value="$(arg 3d_sensor)"/>
+      <arg name="laser_sensor" value="$(arg laser_sensor)"/>
+      <arg name="initial_pose" value="-x $(arg x) -y $(arg y) -Y $(arg yaw)"/>
+  </include>
+
+    <node name="joint_state_publisher" pkg="joint_state_publisher" type="joint_state_publisher"/>
+    <node pkg="robot_state_publisher" type="robot_state_publisher" name="robot_state_publisher" output="screen"/>
+</launch>
