@@ -4,9 +4,10 @@ This repository contains code to replicate my research work titled "**Crowd Navi
 
 The initial results of this work have been presented as an oral presentation at the [6th Muslims in ML Workshop](https://openreview.net/group?id=ICML.cc/2026/Workshop/MusIML&referrer=%5BHomepage%5D(%2F)#tab-accept-poster) at [ICML 2026](https://icml.cc/Conferences/2026). The final version of the work has also been accepted for oral presentation at [The 14th International Conference on Robot Intelligence Technology and Applications (ICRITA)](https://icrita.org/). The TurtleBot2 mobile robot platform was used to train and test these algorithms.
 
-[![Watch the video](https://img.youtube.com/vi/fXlWEECCtvY/maxresdefault.jpg)](https://youtu.be/fXlWEECCtvY)
+[![Watch the video](https://img.youtube.com/vi/tpZ_u8Kq8Q4/maxresdefault.jpg
+)](https://youtu.be/tpZ_u8Kq8Q4?si=tDZmMpDp4TLat2Jz)
 
-If you have found this repository useful or have used this repository in any of your scientific work, please consider citing my work using this [BibTeX Citation](#bibtex-citation). A full mobile robot navigation demonstration video has been uploaded to [YouTube](https://www.youtube.com/watch?v=fXlWEECCtvY&t=1s).
+If you have found this repository useful or have used this repository in any of your scientific work, please consider citing my work using this [BibTeX Citation](#bibtex-citation). A full mobile robot navigation demonstration video has been uploaded to [YouTube](https://www.youtube.com/watch?v=tpZ_u8Kq8Q4).
 
 ## Table of contents
 
